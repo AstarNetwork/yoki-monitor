@@ -1,6 +1,12 @@
 # yoki-monitor
 
-Operational health dashboard for [Yoki Arcade](https://yoki-arcade.astar.network) on Soneium. Live at [`astarnetwork.github.io/yoki-monitor`](https://astarnetwork.github.io/yoki-monitor/).
+> **Archived.** Yoki Arcade was sunset on 2026-12-18 and this repository is no longer maintained.
+> The scheduled jobs were stopped on 2026-12-23, the Slack alerts are off, and the dashboard is no
+> longer published. The code and the data under `data/` are kept as a historical record; the data
+> is frozen at its last snapshot. The Yoki story lives on at [yoki.astar.network](https://yoki.astar.network).
+> Everything below describes the monitor as it ran and is kept for reference.
+
+Operational health dashboard for Yoki Arcade on Soneium. It was served at `astarnetwork.github.io/yoki-monitor` until the sunset.
 
 ## Phase 1 (live)
 
